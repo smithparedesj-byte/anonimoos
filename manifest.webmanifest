@@ -1,0 +1,10 @@
+{
+  "name": "ANONIMO - Mensajes",
+  "short_name": "ANONIMO",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#100d19",
+  "theme_color": "#171323",
+  "description": "Demostración de mensajes anónimos"
+}

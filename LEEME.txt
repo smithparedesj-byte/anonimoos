@@ -1,0 +1,33 @@
+ANONIMO — ARCHIVOS LISTOS PARA PUBLICAR
+
+CONTENIDO
+- index.html: la aplicación.
+- manifest.webmanifest: datos para instalarla como aplicación web.
+- sw.js: caché básica para que la PWA pueda abrirse con conexión intermitente.
+
+IMPORTANTE SOBRE ESTA VERSIÓN
+- Es una demostración de una sola persona/dispositivo.
+- Los mensajes se guardan en el almacenamiento local del navegador. No se envían a un panel OWNER ni a otros teléfonos.
+- El PIN de demostración es 2468 y NO es una contraseña segura. No lo uses para proteger información real.
+- La cámara es opcional, se activa solo después de pulsar el botón y aceptar el permiso del navegador. No se capturan, graban ni transmiten imágenes.
+- Esta versión no recopila direcciones IP, ubicación ni datos del dispositivo.
+- No incluye servidor ni base de datos. Para convertirla en un servicio real multiusuario habría que desarrollar y proteger un backend, añadir aviso de privacidad y controles de seguridad.
+
+CÓMO PUBLICAR GRATIS CON GITHUB PAGES
+1. Entra en https://github.com/ y crea/inicia sesión en tu cuenta.
+2. Crea un repositorio público llamado: anonimo
+3. Descomprime este ZIP en tu teléfono o computadora.
+4. Sube al repositorio los TRES archivos: index.html, manifest.webmanifest y sw.js. También puedes subir LEEME.txt.
+   IMPORTANTE: index.html debe quedar en la raíz del repositorio, no dentro de otra carpeta.
+5. En GitHub abre Settings > Pages.
+6. En "Build and deployment", selecciona "Deploy from a branch".
+7. En Branch selecciona "main" y carpeta "/ (root)"; pulsa Save.
+8. Espera a que GitHub publique la página. La dirección normalmente será:
+   https://TU-USUARIO.github.io/anonimo/
+9. Abre esa dirección en Chrome. En Android, menú ⋮ > Instalar aplicación (o "Añadir a pantalla principal").
+
+CÁMARA E INSTALACIÓN
+La cámara y el service worker requieren HTTPS o localhost. GitHub Pages proporciona HTTPS.
+
+ANTES DE COMPARTIR
+Prueba la página. No prometas que los mensajes son recibidos por un administrador: en esta versión no existe esa función.
